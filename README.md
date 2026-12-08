@@ -1,6 +1,6 @@
 # HTML Minifiers Benchmarks
 
-Updated: 2026-12-07
+Updated: 2026-12-08
 
 This benchmark measures how well different tools minify real-world HTML pages.
 For every URL, the page is fetched and the same source HTML is passed to each minifier.
@@ -18,24 +18,24 @@ Higher is better.
 | Website                                                         | Source (KB) | [html-minifier-terser] | [html-minifier-next] |           [htmlnano] |  [minify] | [minify-html] | [swc-html] |
 | --------------------------------------------------------------- | ----------: | ---------------------: | -------------------: | -------------------: | --------: | ------------: | ---------: |
 | [alistapart.com](https://alistapart.com/)                       |          65 |                  13.9% |                25.2% | **<ins>37.9%</ins>** |     10.1% |         11.2% |      10.7% |
-| [developer.mozilla.org](https://developer.mozilla.org/en-US/)   |         115 |                  44.8% |                43.4% | **<ins>48.5%</ins>** |     41.5% |         41.5% |      41.6% |
-| [css-tricks.com](https://css-tricks.com/)                       |         170 |   **<ins>34.8%</ins>** |                21.5% |                28.7% |     12.6% |         11.9% |      13.5% |
+| [developer.mozilla.org](https://developer.mozilla.org/en-US/)   |         116 |                  44.7% |                43.3% | **<ins>48.4%</ins>** |     41.5% |         41.5% |      41.6% |
 | [mastodon.social](https://mastodon.social/explore)              |          36 |                   6.1% |  **<ins>9.8%</ins>** |                 9.7% |      5.5% |          8.3% |       9.1% |
-| [stackoverflow.blog](https://stackoverflow.blog/)               |         134 |   **<ins>28.8%</ins>** |                 7.9% |                 7.7% |      4.6% |          5.0% |       5.5% |
-| [w3.org](https://w3.org/)                                       |          48 |                  28.9% | **<ins>29.0%</ins>** |                28.6% |     23.9% |         23.8% |      23.8% |
-| [apple.com](https://apple.com/)                                 |         247 |   **<ins>19.8%</ins>** |                11.9% |                10.9% |      7.6% |          6.7% |       6.6% |
-| [en.wikipedia.org](https://en.wikipedia.org/wiki/Main_Page)     |         259 |                  11.3% |                12.7% | **<ins>12.8%</ins>** |      5.9% |          6.2% |       6.1% |
-| [weather.com](https://weather.com/)                             |         361 |   **<ins>16.7%</ins>** |                11.4% |                10.6% |      8.6% |          8.3% |       8.5% |
-| [eff.org](https://eff.org/)                                     |          53 |                  18.5% | **<ins>19.9%</ins>** |                18.6% |     13.7% |         12.7% |      13.3% |
+| [css-tricks.com](https://css-tricks.com/)                       |         170 |   **<ins>34.8%</ins>** |                21.5% |                28.8% |     12.6% |         11.9% |      13.5% |
+| [w3.org](https://w3.org/)                                       |          48 |   **<ins>28.9%</ins>** | **<ins>28.9%</ins>** |                28.6% |     23.9% |         23.8% |      23.8% |
+| [stackoverflow.blog](https://stackoverflow.blog/)               |         134 |   **<ins>29.0%</ins>** |                 7.9% |                 7.7% |      4.6% |          5.0% |       5.5% |
+| [en.wikipedia.org](https://en.wikipedia.org/wiki/Main_Page)     |         255 |                  11.4% |                12.6% | **<ins>12.7%</ins>** |      5.9% |          6.2% |       6.1% |
+| [apple.com](https://apple.com/)                                 |         253 |   **<ins>20.0%</ins>** |                11.8% |                10.9% |      7.7% |          6.8% |       6.6% |
+| [eff.org](https://eff.org/)                                     |          55 |                  18.2% | **<ins>19.6%</ins>** |                18.3% |     13.5% |         12.4% |      13.0% |
 | [edri.org](https://edri.org/)                                   |          86 |                  24.5% | **<ins>34.5%</ins>** |                33.6% |     11.3% |         10.5% |      11.7% |
-| [github.com](https://github.com/)                               |         527 |   **<ins>31.5%</ins>** |                17.7% |                17.6% |      4.7% |          4.3% |       4.4% |
-| [html.spec.whatwg.org](https://html.spec.whatwg.org/multipage/) |         152 |    **<ins>1.6%</ins>** |                 0.4% |                 0.4% |      0.3% |          0.2% |       0.3% |
 | [lafrenchtech.gouv.fr](https://lafrenchtech.gouv.fr/)           |         187 |                  32.5% | **<ins>69.8%</ins>** | **<ins>69.8%</ins>** |     29.8% |         30.4% |      30.6% |
-| [un.org](https://un.org/en/)                                    |         163 |                  23.4% | **<ins>45.0%</ins>** |                44.6% |     19.0% |         16.6% |      16.5% |
-| [leanpub.com](https://leanpub.com/)                             |         575 |   **<ins>16.1%</ins>** |                 8.6% |                 8.9% |      5.0% |          5.1% |       5.2% |
+| [html.spec.whatwg.org](https://html.spec.whatwg.org/multipage/) |         152 |    **<ins>1.6%</ins>** |                 0.4% |                 0.4% |      0.3% |          0.2% |       0.3% |
+| [un.org](https://un.org/en/)                                    |         163 |                  23.4% | **<ins>45.1%</ins>** |                44.6% |     19.0% |         16.6% |      16.5% |
+| [leanpub.com](https://leanpub.com/)                             |         569 |   **<ins>16.0%</ins>** |                 8.8% |                 9.1% |      5.0% |          5.2% |       5.3% |
+| [weather.com](https://weather.com/)                             |         397 |   **<ins>16.2%</ins>** |                11.3% |                10.6% |      8.8% |          8.5% |       8.7% |
+| [github.com](https://github.com/)                               |         527 |   **<ins>31.5%</ins>** |                17.7% |                17.6% |      4.7% |          4.3% |       4.4% |
 | [home.cern](https://home.cern/)                                 |         357 |                  11.6% |                21.2% | **<ins>22.8%</ins>** |      6.9% |          8.2% |       8.4% |
-| [bbc.co.uk](https://bbc.co.uk/)                                 |         682 |                   7.7% |  **<ins>8.2%</ins>** |  **<ins>8.2%</ins>** |      4.8% |          6.4% |       6.5% |
-| [faz.net](https://faz.net/aktuell/)                             |        1491 |                   7.0% |                12.1% | **<ins>16.6%</ins>** |      3.9% |          4.2% |       8.5% |
+| [bbc.co.uk](https://bbc.co.uk/)                                 |         663 |                   7.8% |  **<ins>8.2%</ins>** |  **<ins>8.2%</ins>** |      4.7% |          6.4% |       6.5% |
+| [faz.net](https://faz.net/aktuell/)                             |        1499 |                   7.0% |                12.0% | **<ins>16.5%</ins>** |      3.9% |          4.2% |       8.5% |
 | [tc39.es](https://tc39.es/ecma262/)                             |        7643 |    **<ins>9.1%</ins>** |                 7.9% |                 7.2% |      6.4% |          6.0% |       6.1% |
 | **Avg. minify rate**                                            |             |              **19.4%** |            **20.9%** |            **22.2%** | **11.3%** |     **11.4%** |  **11.8%** |
 
