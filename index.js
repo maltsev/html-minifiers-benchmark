@@ -9,7 +9,6 @@ const urls = JSON.parse(readFileSync('./urls.json', 'utf8')).map((url) => new UR
 const useCache = process.argv.includes('--cache');
 
 const minifiers = {
-    htmlminifierterser: await import('./minifiers/htmlminifierterser.js'),
     htmlminifiernext: await import('./minifiers/htmlminifiernext.js'),
     htmlnano: await import('./minifiers/htmlnano.js'),
     minify: await import('./minifiers/minify.js'),
