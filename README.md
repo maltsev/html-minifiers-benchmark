@@ -1,6 +1,6 @@
 # HTML Minifiers Benchmarks
 
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 This benchmark measures how well different tools minify real-world HTML pages.
 For every URL, the page is fetched and the same source HTML is passed to each minifier.
@@ -17,27 +17,27 @@ Higher is better.
 
 | Website                                                         | Source (KB) | [html-minifier-terser] | [html-minifier-next] |           [htmlnano] |  [minify] | [minify-html] | [swc-html] |
 | --------------------------------------------------------------- | ----------: | ---------------------: | -------------------: | -------------------: | --------: | ------------: | ---------: |
-| [developer.mozilla.org](https://developer.mozilla.org/en-US/)   |         118 |   **<ins>44.7%</ins>** |                43.2% |                42.7% |     41.5% |         41.5% |      41.5% |
+| [developer.mozilla.org](https://developer.mozilla.org/en-US/)   |         115 |   **<ins>44.8%</ins>** |                43.3% |                42.8% |     41.5% |         41.5% |      41.6% |
+| [css-tricks.com](https://css-tricks.com/)                       |          12 |   **<ins>46.7%</ins>** |                36.2% |                31.9% |     17.6% |         18.8% |      23.7% |
+| [lafrenchtech.gouv.fr](https://lafrenchtech.gouv.fr/)           |           1 |                   8.0% | **<ins>14.4%</ins>** |                 8.0% |      7.9% |          7.7% |       7.5% |
 | [alistapart.com](https://alistapart.com/)                       |          67 |                  13.7% |                26.2% | **<ins>38.7%</ins>** |      9.9% |         11.1% |      10.6% |
-| [lafrenchtech.gouv.fr](https://lafrenchtech.gouv.fr/)           |           1 |                   8.0% | **<ins>14.3%</ins>** |                 8.0% |      7.9% |          7.7% |       7.5% |
-| [leanpub.com](https://leanpub.com/)                             |         732 |   **<ins>15.3%</ins>** |                 8.2% |                 8.7% |      4.8% |          5.0% |       5.2% |
-| [en.wikipedia.org](https://en.wikipedia.org/wiki/Main_Page)     |         253 |                  11.4% |                12.6% | **<ins>12.7%</ins>** |      5.9% |          6.2% |       6.1% |
-| [css-tricks.com](https://css-tricks.com/)                       |         178 |   **<ins>33.5%</ins>** |                23.9% |                30.4% |     12.1% |         11.5% |      13.1% |
+| [stackoverflow.blog](https://stackoverflow.blog/)               |         137 |   **<ins>28.8%</ins>** |                 7.7% |                 7.6% |      4.5% |          4.9% |       5.5% |
+| [w3.org](https://w3.org/)                                       |          49 |   **<ins>28.3%</ins>** | **<ins>28.3%</ins>** |                28.0% |     23.4% |         23.3% |      23.2% |
+| [apple.com](https://apple.com/)                                 |         248 |   **<ins>18.3%</ins>** |                10.9% |                10.9% |      7.6% |          6.7% |       6.5% |
+| [en.wikipedia.org](https://en.wikipedia.org/wiki/Main_Page)     |         257 |                  11.3% |                12.6% | **<ins>12.7%</ins>** |      5.9% |          6.2% |       6.1% |
 | [edri.org](https://edri.org/)                                   |          87 |                  24.3% | **<ins>35.3%</ins>** |                34.4% |     11.1% |         10.5% |      11.6% |
-| [stackoverflow.blog](https://stackoverflow.blog/)               |         133 |   **<ins>28.9%</ins>** |                 7.8% |                 7.7% |      4.5% |          4.9% |       5.4% |
-| [w3.org](https://w3.org/)                                       |          49 |                  28.1% | **<ins>28.2%</ins>** |                27.8% |     23.3% |         23.2% |      23.1% |
-| [eff.org](https://eff.org/)                                     |          53 |                  18.8% | **<ins>20.2%</ins>** |                18.8% |     13.8% |         12.8% |      13.4% |
+| [weather.com](https://weather.com/)                             |         404 |   **<ins>16.9%</ins>** |                11.1% |                10.4% |      8.8% |          8.5% |       8.7% |
 | [html.spec.whatwg.org](https://html.spec.whatwg.org/multipage/) |         152 |    **<ins>1.6%</ins>** |                 0.4% |                 0.4% |      0.3% |          0.2% |       0.3% |
-| [apple.com](https://apple.com/)                                 |         246 |   **<ins>18.4%</ins>** |                10.9% |                10.9% |      7.6% |          6.7% |       6.5% |
-| [weather.com](https://weather.com/)                             |         402 |   **<ins>17.0%</ins>** |                11.1% |                10.4% |      8.8% |          8.5% |       8.7% |
+| [eff.org](https://eff.org/)                                     |          54 |                  18.6% | **<ins>20.0%</ins>** |                18.7% |     13.6% |         12.6% |      13.2% |
+| [un.org](https://un.org/en/)                                    |         160 |                  23.7% | **<ins>45.6%</ins>** |                45.2% |     19.1% |         16.8% |      16.6% |
+| [github.com](https://github.com/)                               |         521 |   **<ins>31.7%</ins>** |                17.8% |                17.7% |      4.7% |          4.3% |       4.4% |
+| [home.cern](https://home.cern/)                                 |         356 |                  11.5% |                21.1% | **<ins>22.7%</ins>** |      6.8% |          8.1% |       8.3% |
 | [mastodon.social](https://mastodon.social/explore)              |          36 |                   6.1% |  **<ins>9.8%</ins>** |                 9.7% |      5.5% |          8.3% |       9.1% |
-| [github.com](https://github.com/)                               |         520 |   **<ins>31.7%</ins>** |                17.8% |                17.7% |      4.7% |          4.3% |       4.4% |
-| [un.org](https://un.org/en/)                                    |         160 |                  23.6% | **<ins>45.6%</ins>** |                45.1% |     19.1% |         16.7% |      16.6% |
-| [home.cern](https://home.cern/)                                 |         356 |                  11.5% |                21.2% | **<ins>22.8%</ins>** |      6.8% |          8.1% |       8.3% |
-| [bbc.co.uk](https://bbc.co.uk/)                                 |         734 |                   8.1% |                 8.1% |  **<ins>8.2%</ins>** |      4.8% |          6.3% |       6.5% |
-| [faz.net](https://faz.net/aktuell/)                             |        1492 |                   6.8% |                11.6% | **<ins>16.1%</ins>** |       N/A |          4.0% |       8.3% |
-| [tc39.es](https://tc39.es/ecma262/)                             |        7646 |    **<ins>9.1%</ins>** |                 7.9% |                 7.2% |      6.4% |          6.0% |       6.1% |
-| **Avg. minify rate**                                            |             |              **18.6%** |            **18.6%** |            **19.1%** | **10.5%** |     **10.5%** |  **10.7%** |
+| [leanpub.com](https://leanpub.com/)                             |         733 |   **<ins>15.2%</ins>** |                 8.2% |                 8.6% |      4.7% |          4.9% |       5.2% |
+| [bbc.co.uk](https://bbc.co.uk/)                                 |         797 |    **<ins>8.2%</ins>** |                 8.1% |                 8.1% |      4.9% |          6.4% |       6.5% |
+| [faz.net](https://faz.net/aktuell/)                             |        1510 |                   6.7% |                11.5% | **<ins>16.0%</ins>** |       N/A |          3.9% |       8.2% |
+| [tc39.es](https://tc39.es/ecma262/)                             |        7647 |    **<ins>9.1%</ins>** |                 7.9% |                 7.2% |      6.4% |          6.0% |       6.1% |
+| **Avg. minify rate**                                            |             |              **19.3%** |            **19.2%** |            **19.1%** | **10.8%** |     **10.9%** |  **11.3%** |
 
 New HTML minifiers are welcome!
 Please submit a PR to add a new minifier to the benchmark, or open an issue to request it.
